@@ -1,0 +1,351 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #1a0a0f;
+  background-image: 
+    radial-gradient(circle at 20% 30%, rgba(255, 192, 203, 0.15) 0%, transparent 30%),
+    radial-gradient(circle at 80% 70%, rgba(255, 182, 193, 0.2) 0%, transparent 40%),
+    repeating-linear-gradient(45deg, rgba(0,0,0,0.4) 0px, rgba(0,0,0,0.4) 1px, 
+      rgba(30,10,15,0.3) 1px, rgba(30,10,15,0.3) 6px);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Segoe UI', 'Roboto', system-ui, sans-serif;
+  padding: 0.8rem;
+  color: #ffe4e9;
+}
+
+.card {
+  max-width: 600px;
+  width: 100%;
+  background: rgba(30, 10, 15, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 192, 203, 0.4);
+  border-top: 1px solid rgba(255, 220, 230, 0.6);
+  border-radius: 40px;
+  padding: 1.8rem 1.5rem 2rem;
+  box-shadow: 
+    0 20px 40px rgba(0,0,0,0.6),
+    0 0 0 1px rgba(255, 182, 193, 0.2) inset,
+    0 0 35px rgba(255, 192, 203, 0.2);
+}
+
+.site-title {
+  text-align: center;
+  font-family: 'Courier New', monospace;
+  font-weight: 500;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  font-size: 1rem;
+  color: #ffb6c1;
+  text-shadow: 0 0 10px #ff99aa;
+  border-bottom: 1px dashed #ffb6c1;
+  padding-bottom: 0.8rem;
+  margin-bottom: 1.5rem;
+  word-break: break-word;
+}
+
+.site-title i {
+  margin: 0 4px;
+  color: #ffc0cb;
+  font-size: 0.9rem;
+}
+
+.avatar-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.avatar-frame {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: #2a1018;
+  box-shadow: 
+    0 0 0 3px #ffb6c1,
+    0 0 0 6px rgba(255, 192, 203, 0.2),
+    0 0 25px #ff99aa,
+    inset 0 0 15px #ffc0cb;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.whisper-text {
+  font-family: 'Courier New', monospace;
+  font-size: 0.75rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #ffb6c1;
+  text-shadow: 0 0 5px #ffa5b9;
+  margin-top: 5px;
+  border-left: 2px solid #ffc0cb;
+  padding-left: 12px;
+  word-break: break-word;
+  text-align: center;
+}
+
+.status-text {
+  font-family: 'Courier New', monospace;
+  font-size: 0.7rem;
+  letter-spacing: 1.5px;
+  text-transform: lowercase;
+  color: #ffd0d9;
+  text-shadow: 0 0 4px #ffb6c1;
+  margin-top: 8px;
+  padding: 5px 12px;
+  background: rgba(255, 192, 203, 0.1);
+  border-radius: 30px;
+  border: 1px solid #ffb6c1;
+  backdrop-filter: blur(4px);
+  text-align: center;
+  word-break: break-word;
+}
+
+.contact-block {
+  background: rgba(40, 15, 20, 0.5);
+  border-radius: 30px;
+  padding: 1.2rem 1rem;
+  margin: 1.2rem 0 1.5rem;
+  border: 1px solid #ffb6c1;
+  box-shadow: inset 0 2px 6px rgba(255,192,203,0.1), 0 6px 10px rgba(0,0,0,0.2);
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+  padding: 0.2rem 0;
+  border-bottom: 1px dotted #ffc0cb;
+}
+
+.contact-item:last-of-type {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.contact-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: #ffd9e2;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+.contact-label i {
+  width: 22px;
+  color: #ffb6c1;
+  font-size: 1.2rem;
+}
+
+.contact-value {
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+  background: #2e141c;
+  padding: 0.25rem 1rem;
+  border-radius: 40px;
+  border: 1px solid #ffb6c1;
+  color: #ffeef2;
+  box-shadow: inset 0 1px 3px #1a0a0f;
+  word-break: break-word;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+}
+
+.contact-value a {
+  color: #ffd0d9;
+  text-decoration: none;
+  word-break: break-all;
+}
+
+.flex-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  max-width: 100%;
+}
+
+.copy-btn {
+  background: #2e141c;
+  border: 1px solid #ffb6c1;
+  color: #ffb6c1;
+  border-radius: 30px;
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.disclaimer {
+  margin-top: 1.5rem;
+  padding: 1.2rem 1rem;
+  background: #1f0b12;
+  border-left: 5px solid #ffb6c1;
+  border-radius: 16px 24px 24px 16px;
+  font-size: 0.7rem;
+  line-height: 1.5;
+  color: #f0cdd8;
+  font-family: 'Courier New', monospace;
+  word-break: break-word;
+}
+
+.disclaimer-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #ffd0d9;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.7rem;
+}
+
+.ghost-note {
+  margin-top: 1rem;
+  text-align: right;
+  font-size: 0.6rem;
+  color: #b3848f;
+  font-family: monospace;
+  border-top: 1px dashed #ffb6c1;
+  padding-top: 0.8rem;
+}
+
+.toast-msg {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #2e141c;
+  color: #ffd0d9;
+  border: 1px solid #ffb6c1;
+  padding: 8px 20px;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 20px #ffb6c1;
+  opacity: 0;
+  transition: opacity 0.2s;
+  pointer-events: none;
+  z-index: 999;
+}
+
+.toast-msg.show {
+  opacity: 1;
+}
+
+.counter-container {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.counter-caption {
+  font-family: 'Courier New', monospace;
+  color: #ffb6c1;
+  font-size: 0.65rem;
+  margin-top: 5px;
+  letter-spacing: 1px;
+}
+
+/* Улучшенная мобильная адаптация */
+@media (max-width: 480px) {
+  body {
+    padding: 0.4rem;
+  }
+
+  .card {
+    padding: 1.5rem 1rem;
+    border-radius: 32px;
+  }
+
+  .site-title {
+    font-size: 0.9rem;
+    letter-spacing: 3px;
+  }
+
+  .avatar-frame {
+    width: 110px;
+    height: 110px;
+  }
+
+  .whisper-text {
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+  }
+
+  .status-text {
+    font-size: 0.65rem;
+    padding: 4px 10px;
+  }
+
+  .contact-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .contact-value {
+    font-size: 0.85rem;
+    padding: 0.2rem 0.8rem;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .flex-row {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .contact-label {
+    font-size: 0.8rem;
+  }
+
+  .copy-btn {
+    width: 30px;
+    height: 30px;
+  }
+
+  .disclaimer {
+    padding: 1rem 0.8rem;
+    font-size: 0.65rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .avatar-frame {
+    width: 100px;
+    height: 100px;
+  }
+
+  .contact-value {
+    font-size: 0.8rem;
+  }
+
+  .site-title {
+    font-size: 0.8rem;
+  }
+}

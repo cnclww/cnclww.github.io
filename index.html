@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <meta name="theme-color" content="#fce4ec">
+  <title>✨ cnclw ✨</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <div class="site-title">
+      <i class="fas fa-star"></i> BIO BY CNCLW <i class="fas fa-star"></i>
+    </div>
+
+    <div class="avatar-section">
+      <div class="avatar-frame">
+        <!-- ВСТАВЬ СВОЙ ПУТЬ К АВАТАРКЕ -->
+        <img src="image.jpg" alt="avatar" class="avatar-img">
+      </div>
+      <div class="whisper-text">
+        <i class="fas fa-star star-decoration"></i> WAKEN ONES' DEAD <i class="fas fa-star star-decoration"></i>
+      </div>
+      <div class="status-text">
+        ✧ сосeт проказнику ✧
+      </div>
+    </div>
+
+    <div class="contact-block">
+      <!-- Telegram -->
+      <div class="contact-item">
+        <div class="contact-label">
+          <i class="fab fa-telegram-plane"></i> 
+          <span>Telegram</span>
+        </div>
+        <div class="flex-row">
+          <span class="contact-value">
+            <a href="https://t.me/cnclw" target="_blank" rel="noopener noreferrer">@cnclw</a>
+          </span>
+          <button class="copy-btn" data-copy="@cnclw">
+            <i class="far fa-copy"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- ТГК -->
+      <div class="contact-item">
+        <div class="contact-label">
+          <i class="fas fa-broadcast-tower"></i>
+          <span>ТГК</span>
+        </div>
+        <div class="flex-row">
+          <span class="contact-value">
+            <a href="https://t.me/cnclww" target="_blank" rel="noopener noreferrer">@cnclww</a>
+          </span>
+          <button class="copy-btn" data-copy="@cnclww">
+            <i class="far fa-copy"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- TikTok -->
+      <div class="contact-item">
+        <div class="contact-label">
+          <i class="fab fa-tiktok"></i>
+          <span>TikTok</span>
+        </div>
+        <div class="flex-row">
+          <span class="contact-value">
+            <a href="https://www.tiktok.com/@cnclw?_r=1&_t=ZS-95Q3IUCjtJ7" target="_blank" rel="noopener noreferrer">@cnclw</a>
+          </span>
+          <button class="copy-btn" data-copy="@cnclw">
+            <i class="far fa-copy"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Steam -->
+      <div class="contact-item">
+        <div class="contact-label">
+          <i class="fab fa-steam"></i>
+          <span>Steam</span>
+        </div>
+        <div class="flex-row">
+          <span class="contact-value">
+            <a href="https://steamcommunity.com/my/" target="_blank" rel="noopener noreferrer">мисс посудомойка</a>
+          </span>
+          <button class="copy-btn" data-copy="мисс посудомойка">
+            <i class="far fa-copy"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- Дисклеймер -->
+    <div class="disclaimer">
+      <div class="disclaimer-header">
+        <i class="fas fa-star"></i> 
+        <span>DISCLAIMER</span>
+        <i class="fas fa-star"></i>
+      </div>
+      Я законопослушный пользователь Telegram. Не занимаюсь незаконной деятельностью, не распространяю, не призываю. Всё, что написано с этого аккаунта (включая сообщения в личке, чатах и каналах), написано не мной. Мой аккаунт мог быть скомпрометирован, либо в переписки добавлен спам-бот/кейлоггер. Все действия от моего имени прошу считать следствием взлома или технической ошибки. За достоверность сообщений, отправленных не мной, ответственности не несу.
+    </div>
+    
+    <div class="ghost-note">
+      <i class="far fa-star"></i> soft contact
+    </div>
+  </div>
+
+  <div id="copyToast" class="toast-msg">✨ скопировано ✨</div>
+
+  <script>
+    (function(){
+      const toast = document.getElementById('copyToast');
+      function showToast(msg) {
+        toast.textContent = msg || '✨ скопировано ✨';
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 1500);
+      }
+      async function copyText(text) {
+        try {
+          await navigator.clipboard.writeText(text);
+          showToast('✨ ' + text + ' — скопировано ✨');
+        } catch (err) {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed'; ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); showToast('✨ скопировано (fallback) ✨'); }
+          catch(e) { alert('Не удалось скопировать'); }
+          document.body.removeChild(ta);
+        }
+      }
+      document.querySelectorAll('[data-copy]').forEach(btn => {
+        btn.addEventListener('click', e => {
+          e.preventDefault();
+          copyText(btn.getAttribute('data-copy'));
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
